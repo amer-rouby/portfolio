@@ -67,67 +67,89 @@ export class App {
 
   achievements: Achievement[] = [
     {
-      value: '35%',
-      title: 'Faster UI delivery',
-      description: 'Accelerated cross-team product delivery by leading a centralized reusable component library based on design system principles.'
+      value: '30%',
+      title: 'Faster initial load time',
+      description: 'Cut initial application load time through lazy loading, dynamic code splitting, and OnPush change detection on a production Angular platform.'
     },
     {
-      value: 'Angular v16+',
-      title: 'Deep frontend architecture',
-      description: 'Advanced Angular work across RxJS streams, NgRx Store, signal state management, custom directives, lazy loading, and modular code organization.'
+      value: '15+',
+      title: 'Reusable UI components shipped',
+      description: 'Built a component library with Angular Material and SCSS that cut new-feature development time across the engineering team.'
     },
     {
-      value: 'Enterprise',
-      title: 'Production-grade delivery',
-      description: 'Experience with secure REST integrations, performance optimization, Web Vitals, CI/CD automation, testing, and accessibility standards.'
+      value: '4+ Years',
+      title: 'Angular-focused experience',
+      description: 'Angular v16+, RxJS, NgRx, and standalone/signals-based architecture, working with international remote teams.'
     }
   ];
 
   projects: Project[] = [
     {
-      name: 'Smartpharma',
-      type: 'Enterprise E-Commerce Platform',
-      summary: 'A scalable commerce experience with secure checkout flows and multi-provider payment integration.',
+      name: 'Zaki Supermarket',
+      type: 'Full-Stack Retail Management System + Mobile (in progress)',
+      summary: 'A complete retail management system - Spring Boot API and Angular front end - covering POS, inventory, purchasing, and a 13-feature rule-based "Zaki AI" layer, with a companion mobile app in progress.',
       impact: [
-        'Engineered credit card payment gateway workflows with guarded transaction states.',
-        'Improved multi-version maintenance through advanced Git worktree development flows.',
-        'Designed checkout data handling patterns for reliable API-driven commerce journeys.'
+        'Designed 13 zero-cost, rule-based "AI" features (stockout-risk prediction, reorder/pricing recommendations, anomaly detection, a data-grounded Q&A assistant) - no paid AI API, every answer traceable to real store data.',
+        'Built offline-first POS (service worker + IndexedDB sync queue) and an Egyptian e-invoice (ETA) integration layer.',
+        'Own the system end to end: PostgreSQL schema, Spring Security/JWT auth, an Angular 22 standalone/signals front end, and a mobile client underway.'
       ],
-      stack: ['Angular', 'TypeScript', 'REST APIs', 'Payments', 'Worktrees']
+      stack: ['Angular', 'Spring Boot', 'PostgreSQL', 'JWT', 'RxJS']
+    },
+    {
+      name: 'Smartpharma',
+      type: 'Full-Stack Platform - Web + Mobile',
+      summary: 'A multi-tenant pharmacy management platform: Spring Boot API, Angular web app, and an Ionic/Capacitor mobile app.',
+      impact: [
+        'Built dynamic payment gateway forms with custom Reactive Form validation, reducing checkout errors by 25%.',
+        'Streamlined checkout data flow with RxJS for real-time inventory and payment state synchronization.',
+        'Shipped a companion Ionic/Capacitor mobile app (barcode scanning, camera) alongside the web platform.'
+      ],
+      stack: ['Angular', 'Spring Boot', 'Ionic/Capacitor', 'RxJS']
+    },
+    {
+      name: 'Sahm Food Smart POS',
+      type: 'Full-Stack Restaurant POS (Hiring Challenge)',
+      summary: 'An Arabic-first smart restaurant POS workspace built for a technical hiring challenge - live orders, AI recommendations, and offline recovery.',
+      impact: [
+        'Built a live orders workspace and kitchen-load monitor with simulated real-time status updates.',
+        'Implemented offline support with optimistic action queuing, duplicate prevention, and reconnection recovery.',
+        'Covered core flows with automated tests: search, order transitions, kitchen priority, and offline queue behavior.'
+      ],
+      stack: ['Angular', 'RxJS', 'RTL/i18n', 'Testing']
     },
     {
       name: 'Employees Management System',
-      type: 'Internal Enterprise Dashboard',
-      summary: 'A secure, data-heavy admin platform for operational teams and analytical workflows.',
+      type: 'Full-Stack Internal Dashboard',
+      summary: 'An enterprise administration dashboard - Spring Boot API and Angular front end - for tracking and managing corporate workforce metrics.',
       impact: [
-        'Built advanced Reactive Forms for complex administrative data entry.',
-        'Reduced unnecessary layout re-renders with deterministic state boundaries.',
-        'Delivered clean analytical views for repeated enterprise use.'
+        'Implemented client-side state management with NgRx Store, keeping state predictable across complex workflows.',
+        'Designed interactive data grids with custom client-side validation rules to maintain data integrity.',
+        'Built with Reactive Forms for complex administrative data entry.'
       ],
-      stack: ['Angular', 'Reactive Forms', 'State Management', 'Dashboards', 'Security']
+      stack: ['Angular', 'Spring Boot', 'NgRx', 'Reactive Forms']
     }
   ];
 
   skillGroups: SkillGroup[] = [
     {
-      title: 'Angular Architecture',
-      note: 'Building scalable Angular apps with predictable data flow, strong module boundaries, and maintainable UI patterns.',
-      skills: ['Standalone APIs', 'RxJS Streams', 'NgRx Store', 'Signals', 'Custom Directives', 'Lazy Loading']
+      title: 'Angular',
+      note: 'Building scalable Angular apps with predictable data flow and maintainable UI patterns.',
+      skills: ['Angular v16+', 'Standalone Components', 'Signals', 'RxJS', 'NgRx', 'Lazy Loading']
     },
     {
-      title: 'Enterprise Frontend',
-      note: 'Structuring products for multiple teams, shared UI foundations, and long-lived business applications.',
-      skills: ['Micro-Frontends', 'Module Federation', 'Nx', 'Design Systems', 'SSR/SSG', 'Clean Architecture']
+      title: 'Languages & Styling',
+      note: 'Core languages and styling tools used day to day.',
+      skills: ['TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'SCSS']
     },
     {
-      title: 'Quality & Delivery',
-      note: 'Keeping releases reliable through testing, automation, performance budgets, and measurable browser quality.',
-      skills: ['Web Vitals', 'Cypress', 'Playwright', 'Jest', 'GitHub Actions', 'Docker']
+      title: 'Frameworks & UI',
+      note: 'UI frameworks and component libraries for production interfaces.',
+      skills: ['Angular Material', 'React', 'Bootstrap', 'REST APIs']
     },
     {
-      title: 'UI Engineering',
-      note: 'Crafting accessible interfaces with semantic HTML, polished CSS, and responsive layouts that hold up in production.',
-      skills: ['WCAG 2.1 AA', 'ARIA', 'SASS', 'CSS Grid', 'Material Design', 'Animations']
+      title: 'Tooling & Workflow',
+      note: 'How the code actually gets built, reviewed, and shipped.',
+      skills: ['Git', 'GitHub', 'Git Worktrees', 'Webpack', 'Agile/Scrum', 'VS Code']
     }
   ];
 }

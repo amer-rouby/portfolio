@@ -9,10 +9,27 @@
 
 .timeline {
   position: relative;
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.timeline-item {
+  position: relative;
   display: grid;
   grid-template-columns: 24px 1fr;
   gap: 22px;
-  padding: 34px;
+}
+
+.timeline-item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 24px;
+  bottom: -40px;
+  width: 2px;
+  background: color-mix(in srgb, var(--accent-2) 30%, transparent);
 }
 
 .timeline-dot {

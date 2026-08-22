@@ -10,9 +10,9 @@ import { CommonModule } from '@angular/common';
 })
 export class HeroComponent {
   phrases = [
-    'enterprise frontend systems',
-    'scalable Angular architectures',
-    'reusable design systems',
+    'scalable Angular applications',
+    'reusable component libraries',
+    'reactive state management',
     'high-performance dashboards'
   ];
   typedText = '';
