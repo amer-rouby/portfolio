@@ -1,0 +1,33 @@
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin: 34px 0 48px;
+  padding: 38px 44px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 28%, var(--panel)), var(--panel));
+}
+
+.contact .eyebrow {
+  color: var(--accent-3);
+}
+
+.contact h2 {
+  max-width: 900px;
+  margin-bottom: 0;
+  font-size: clamp(2.4rem, 3.8vw, 4.3rem);
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  justify-content: flex-end;
+}
+
+.phone-button {
+  min-width: 190px;
+  white-space: nowrap;
+}

@@ -1,0 +1,104 @@
+.stack-strip {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 22px;
+  margin-bottom: 80px;
+}
+
+.architecture-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 20px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.card-title span {
+  flex: 0 0 58px;
+  width: 58px;
+  height: 12px;
+  border-radius: 0;
+  background:
+    radial-gradient(circle at 6px 6px, #22c55e 0 6px, transparent 7px),
+    radial-gradient(circle at 29px 6px, var(--accent-3) 0 6px, transparent 7px),
+    radial-gradient(circle at 52px 6px, var(--danger) 0 6px, transparent 7px);
+}
+
+.architecture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  padding: 20px;
+}
+
+.node {
+  min-height: 78px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--panel-strong) 82%, transparent);
+  color: var(--ink);
+  font-weight: 900;
+  text-align: center;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.node:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--line));
+}
+
+.node.active {
+  background: var(--accent-3);
+  color: #11182a;
+}
+
+.node.accent {
+  background: var(--accent-2);
+  color: #061014;
+}
+
+.status-list {
+  display: grid;
+  gap: 12px;
+}
+
+.status-list div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+  background: var(--panel);
+}
+
+.status-list svg {
+  flex-shrink: 0;
+  color: var(--accent-2);
+}
+
+.status-list span {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.status-list strong {
+  text-align: right;
+  color: var(--ink);
+}
+
+.inline-link.dark {
+  color: var(--ink);
+}
